@@ -14,7 +14,7 @@
       --text: #1f2328;
       --muted: #5c636b;
       --rule: #e6e4df;
-      --accent: #8a6a1f;        /* Vanderbilt-ish gold, darkened for contrast */
+      --accent: #8a6a1f;        
       --accent-hover: #5e4710;
       --tag-bg: #f3f0e8;
     }
@@ -46,7 +46,7 @@
     header { display: flex; gap: 32px; align-items: center; }
     .photo {
       width: 168px; height: 168px; flex: none;
-      border-radius: 50%; object-fit: cover; object-position: center;
+      border-radius: 6px; object-fit: cover; object-position: center;
       border: 1px solid var(--rule);
     }
     h1 { font-size: 2.3rem; line-height: 1.15; margin: 0 0 14px; }
@@ -120,15 +120,14 @@
   <section id="about">
     <h2>About</h2>
     <p>
-      I'm an M.S. student in Computer Science at Vanderbilt University. My interests are in
-      deep learning, computer vision, and signal processing, with recent work spanning
-      3D scene reconstruction, camera pose estimation, and underwater acoustic machine learning.
+      Hi! My name is Compton. I'm a M.S. student in Computer Science at Vanderbilt University. My research and academic interests are in
+      deep learning methods, computer vision, and signal processing.
     </p>
     <p>
-      Previously, I earned B.S. degrees in Computer Science and Mathematics (cum laude) from the
+      Previously, I earned B.S. degrees in Computer Science and Mathematics (Emphasis in Data Science) with honors from the
       University of Mississippi, where my honors thesis on SpaceForge was funded by the Stamps Impact Prize.
-      I've also worked as an ML engineering intern at Almanac Systems and as an HPC research intern at the
-      U.S. Army Engineer Research and Development Center (ERDC).
+      I've also worked as an ML engineering intern and researcher, working at a Stealth startup and the U.S.
+      Army Research and Development Center (ERDC).
     </p>
   </section>
 
@@ -153,12 +152,14 @@
 
     <div class="item">
       <h3>SpaceForge</h3>
-      <p>A prompt-guided pipeline that turns a single indoor photograph into a voxelized 3D scene for wireless signal simulation. It segments objects with GroundingDINO and SAM2, reconstructs per-object meshes with SPAR3D, estimates object poses, assembles the scene, and voxelizes it with Open3D.</p>
+      <p>A prompt guided pipeline that turns a single indoor photograph into a voxelized 3D scene for wireless signal simulation. It segments objects with GroundingDINO and SAM2, reconstructs per-object meshes with SPAR3D, estimates object poses, assembles the scene, and voxelizes it with Open3D.</p>
     </div>
 
     <div class="item">
       <h3>Improving Emergency Risk Prediction through Collective Prediction</h3>
-      <p>A four-person course project built around NYC Emergency Management (NYCEM): an LLM-driven expert-elicitation system in which an interviewer agent runs adaptive interviews and an evaluator agent scores the answers. I led the evaluation, a simulated study with 24 expert personas that compared adaptive interviews with a fixed form on answer completeness and on Brier scores for hindcast forecasts built from Hurricane Sandy, Hurricane Ida, and NYC heat-wave data. I also checked the LLM evaluator against human ratings (weighted &kappa; = 0.73).</p>
+      <!-- TODO: confirm Yu's full name and the author order -->
+      <div class="meta">Lucia Fang, Jiahao Zhang, Soyon Choi, <strong>Compton Ross</strong></div>
+      <p>A group project for NYC Emergency Management (NYCEM): an LLM-based expert-elicitation system in which an interviewer agent runs adaptive interviews with emergency-management experts and an evaluator agent scores their answers, compared against a fixed questionnaire on answer completeness and forecast accuracy.</p>
     </div>
 
     <div class="item">
@@ -178,8 +179,7 @@
       <div class="meta">University of Mississippi</div>
     </div>
     <div class="item">
-      <!-- TODO: add the semester for CSCI 456 in the span below -->
-      <div class="row"><h3>Teaching Assistant, CSCI 456: Advanced Data Science</h3><span class="when"></span></div>
+      <div class="row"><h3>Teaching Assistant, CSCI 456: Advanced Data Science</h3><span class="when">Spring 2026</span></div>
       <div class="meta">University of Mississippi</div>
     </div>
   </section>
